@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Your Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Yueee</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <h1>About</h1>
+    <p class="tagline">A little about me and this project</p>
+  </header>
+
+  <main class="content">
+    <section>
+      <h2>Who I am</h2>
+      <p>Edit this paragraph to introduce yourself. Example: I'm a developer who likes building simple, fast static sites and experimenting with small projects.</p>
+    </section>
+
+    <section>
+      <h2>Why this site</h2>
+      <p>This site is designed to be simple, mobile-friendly, and free to host on GitHub Pages.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Yueee77</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

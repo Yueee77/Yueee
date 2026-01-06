@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — Your Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Yueee</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <h1>Welcome to my site</h1>
+    <p class="tagline">A small static site hosted on GitHub Pages</p>
+  </header>
+
+  <main class="content">
+    <section>
+      <h2>Intro</h2>
+      <p>This is a starter homepage. Edit <code>docs/index.html</code> and the other files in <code>docs/</code> to personalize the content.</p>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <ul>
+        <li>Quick static site (HTML/CSS) → free on GitHub Pages</li>
+        <li>Multi-page layout: About, Projects, Contact</li>
+        <li>Easy to customize and extend</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Yueee77 · <a href="https://github.com/Yueee77">GitHub</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Your Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Yueee</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+    <h1>Contact</h1>
+    <p class="tagline">Get in touch</p>
+  </header>
+
+  <main class="content">
+    <section>
+      <h2>Email</h2>
+      <p>You can reach me at <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+
+    <section>
+      <h2>Send a quick message</h2>
+      <form action="mailto:you@example.com" method="post" enctype="text/plain" class="contact-form">
+        <label>
+          Your name
+          <input type="text" name="name" placeholder="Your name" />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="Say hi"></textarea>
+        </label>
+        <button type="submit">Send (opens mail client)</button>
+      </form>
+      <p class="muted">Tip: replace the mailto target with a forms service (Netlify Forms, Formspree) if you want submissions saved.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Yueee77</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

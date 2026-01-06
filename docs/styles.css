@@ -1,0 +1,62 @@
+:root{
+  --bg:#0f1720;
+  --card:#0b1220;
+  --muted:#9aa6b2;
+  --accent:#60a5fa;
+  --text:#e6eef6;
+  --radius:12px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:linear-gradient(180deg,#071021 0%, #07162a 100%);
+  color:var(--text);
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  padding:28px;
+}
+
+/* Header & nav */
+.site-header{max-width:1000px;margin:0 auto 18px;text-align:center}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
+.logo{font-weight:700;color:var(--text);text-decoration:none}
+.nav-links a{color:var(--muted);margin-left:12px;text-decoration:none}
+.nav-links a:hover{color:var(--accent)}
+
+/* Content */
+.content{
+  max-width:1000px;
+  margin:0 auto;
+  background:rgba(255,255,255,0.02);
+  padding:28px;
+  border-radius:var(--radius);
+  box-shadow:0 6px 30px rgba(2,6,23,0.6);
+}
+.content h2{color:var(--accent); margin-top:0}
+a{color:var(--accent)}
+.site-footer{max-width:1000px;margin:18px auto 0;text-align:center;color:var(--muted)}
+
+/* Projects grid */
+.projects-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:18px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+.card h3{margin:0 0 8px}
+
+/* Contact form */
+.contact-form{display:flex;flex-direction:column;gap:10px}
+.contact-form label{display:flex;flex-direction:column;font-size:0.95rem}
+.contact-form input, .contact-form textarea{
+  margin-top:6px;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--text)
+}
+button{background:var(--accent);border:none;color:#07203a;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600}
+button:hover{opacity:0.95}
+.muted{color:var(--muted);font-size:0.9rem}
+
+/* Responsive */
+@media(min-width:700px){
+  .projects-grid{grid-template-columns:repeat(3,1fr)}
+  .nav{gap:24px}
+}
